@@ -52,6 +52,9 @@ export async function GET(
 
     const data = await response.json();
 
+    // Log the response to help debug
+    console.log(`[Job Status] Job ${jobId} (${jobType}):`, JSON.stringify(data, null, 2));
+
     // Convert relative URLs to absolute URLs in artifacts and output
     const apiBaseUrl = new URL(apiUrl).origin;
     

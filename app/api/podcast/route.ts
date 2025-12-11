@@ -31,15 +31,7 @@ async function createVPJob(topic: string) {
           content: contentText,
         }
       },
-      factory_settings: {
-        content_type: 'general',
-        style: 'educational',
-        length: 'short',
-        speaker1_voice_style: 'conversational and inquisitive',
-        speaker2_voice_style: 'confident and articulate',
-        enable_background_music: false,
-        preprocess_only: false
-      },
+      factory_settings: {},
       metadata: {
         user_id: 'anonymous-podcast',
         topic: topic
@@ -81,7 +73,6 @@ async function createThumbnailJob(topic: string) {
       factory_settings: {
         num_inference_steps: 50,
         enhance_prompt: true,
-        preprocess_only: false,
         width: 1664,
         height: 928,
       },
